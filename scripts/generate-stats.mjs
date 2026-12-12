@@ -3,6 +3,13 @@ import path from 'node:path';
 
 const TOKEN = process.env.GH_PAT;
 const USER = process.env.GH_USER || 'w1ck3ds0d4';
+// A GitHub login is letters, digits and hyphens, 39 characters at most. This value is
+// interpolated straight into the GraphQL query text and a search string below, so refuse
+// anything else instead of building an altered query.
+if (!/^[A-Za-z0-9-]{1,39}$/.test(USER)) {
+  console.error(`Refusing an invalid GH_USER: ${JSON.stringify(USER)}`);
+  process.exit(1);
+}
 const OUT_DIR = path.resolve('assets');
 const VERSION = process.env.ASSET_VERSION || '';
 const assetName = (name) => VERSION ? `${name}.${VERSION}.svg` : `${name}.svg`;
