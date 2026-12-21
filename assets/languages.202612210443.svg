@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="968" height="250" viewBox="0 0 968 250" fill="none" role="img">
+  <rect width="968" height="250" fill="#0a192f" rx="6"/>
+  <style>
+    .title { font: 700 15px "Segoe UI", Helvetica, sans-serif; fill: #64ffda; letter-spacing: 0.5px; }
+    .lang-name { font: 600 13px "Segoe UI", Helvetica, sans-serif; fill: #ccd6f6; }
+    .lang-pct { font: 400 13px "Segoe UI", Helvetica, sans-serif; fill: #8892b0; }
+  </style>
+  <text x="30" y="30" class="title">Most Used Languages</text>
+  <path d="M 130 67 A 78 78 0 1 1 60.874096145000394 181.1332176290647 L 85.68852316987204 168.16231899299018 A 50 50 0 1 0 130 95 Z" fill="#3178c6"/><path d="M 60.874096145000394 181.1332176290647 A 78 78 0 0 1 54.91839488970841 123.86347772072627 L 81.87076595494128 131.45094725687582 A 50 50 0 0 0 85.68852316987204 168.16231899299018 Z" fill="#dea584"/><path d="M 54.91839488970841 123.86347772072627 A 78 78 0 0 1 88.58558680556885 78.90275058853865 L 103.45229923433901 102.62996832598631 A 50 50 0 0 0 81.87076595494128 131.45094725687582 Z" fill="#7355dd"/><path d="M 88.58558680556885 78.90275058853865 A 78 78 0 0 1 106.99915488964123 70.46838842337243 L 115.25586851900078 97.22332591241823 A 50 50 0 0 0 103.45229923433901 102.62996832598631 Z" fill="#663399"/><path d="M 106.99915488964123 70.46838842337243 A 78 78 0 0 1 118.7189221167115 67.82009794129577 L 122.7685398184048 95.52570380852293 A 50 50 0 0 0 115.25586851900078 97.22332591241823 Z" fill="#f1e05a"/><path d="M 118.7189221167115 67.82009794129577 A 78 78 0 0 1 124.39339376076283 67.20176116081967 L 126.40602164151464 95.1293340774485 A 50 50 0 0 0 122.7685398184048 95.52570380852293 Z" fill="#e34c26"/><path d="M 124.39339376076283 67.20176116081967 A 78 78 0 0 1 126.79110680524158 67.0660343337731 L 127.94301718284717 95.0423297011366 A 50 50 0 0 0 126.40602164151464 95.1293340774485 Z" fill="#336790"/><path d="M 126.79110680524158 67.0660343337731 A 78 78 0 0 1 129.1713767178196 67.004401512289 L 129.46883122937155 95.00282148223653 A 50 50 0 0 0 127.94301718284717 95.0423297011366 Z" fill="#89e051"/><path d="M 129.1713767178196 67.004401512289 A 78 78 0 0 1 130.00000000000006 67 L 130.00000000000003 95 A 50 50 0 0 0 129.46883122937155 95.00282148223653 Z" fill="#012456"/>
+  
+    <rect x="290" y="69" width="12" height="12" rx="3" fill="#3178c6"/>
+    <text x="312" y="80" class="lang-name">TypeScript</text>
+    <text x="599" y="80" class="lang-pct" text-anchor="end">67.33%</text>
+    <rect x="290" y="99" width="12" height="12" rx="3" fill="#dea584"/>
+    <text x="312" y="110" class="lang-name">Rust</text>
+    <text x="599" y="110" class="lang-pct" text-anchor="end">12.03%</text>
+    <rect x="290" y="129" width="12" height="12" rx="3" fill="#7355dd"/>
+    <text x="312" y="140" class="lang-name">C#</text>
+    <text x="599" y="140" class="lang-pct" text-anchor="end">11.72%</text>
+    <rect x="290" y="159" width="12" height="12" rx="3" fill="#663399"/>
+    <text x="312" y="170" class="lang-name">CSS</text>
+    <text x="599" y="170" class="lang-pct" text-anchor="end">4.14%</text>
+    <rect x="290" y="189" width="12" height="12" rx="3" fill="#f1e05a"/>
+    <text x="312" y="200" class="lang-name">JavaScript</text>
+    <text x="599" y="200" class="lang-pct" text-anchor="end">2.45%</text>
+    <rect x="629" y="69" width="12" height="12" rx="3" fill="#e34c26"/>
+    <text x="651" y="80" class="lang-name">HTML</text>
+    <text x="938" y="80" class="lang-pct" text-anchor="end">1.16%</text>
+    <rect x="629" y="99" width="12" height="12" rx="3" fill="#336790"/>
+    <text x="651" y="110" class="lang-name">PLpgSQL</text>
+    <text x="938" y="110" class="lang-pct" text-anchor="end">0.49%</text>
+    <rect x="629" y="129" width="12" height="12" rx="3" fill="#89e051"/>
+    <text x="651" y="140" class="lang-name">Shell</text>
+    <text x="938" y="140" class="lang-pct" text-anchor="end">0.49%</text>
+    <rect x="629" y="159" width="12" height="12" rx="3" fill="#012456"/>
+    <text x="651" y="170" class="lang-name">PowerShell</text>
+    <text x="938" y="170" class="lang-pct" text-anchor="end">0.17%</text>
+</svg>
